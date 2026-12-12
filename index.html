@@ -5,6 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Victor Ferrari - Game Designer</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* Intro text under the studio heading */
+        .secao-intro { max-width: 760px; margin: -10px auto 30px; text-align: center; opacity: .85; line-height: 1.6; }
+        .secao-intro a { color: inherit; }
+        .subsecao-titulo { text-align: center; margin: 30px 0 20px; font-size: 1.4rem; opacity: .9; }
+        .play-button + .play-button { margin-left: 8px; }
+
+        /* Compact header: smaller name/title, less space before the projects */
+        #home { padding-top: 90px; padding-bottom: 10px; margin-bottom: 0; min-height: 0; height: auto; }
+        #home h1 { font-size: clamp(1.8rem, 4vw, 2.4rem); margin: 0 0 4px; }
+        #home p { font-size: 1.05rem; margin: 0; }
+        #home .header-resumo { max-width: 640px; margin: 10px auto 0; font-size: .95rem; line-height: 1.6; opacity: .8; }
+        #goiaba { margin-top: 0; padding-top: 10px; }
+        #goiaba .jogos-titulo { margin-top: 0; }
+        /* Section titles match the name size */
+        h2.jogos-titulo, h2.contact-titulo { font-size: clamp(1.8rem, 4vw, 2.4rem); }
+        .jogo-tag { display: inline-block; font-size: .75rem; padding: 2px 8px; border-radius: 999px; border: 1px solid currentColor; opacity: .75; margin-bottom: 8px; }
+
+        /* Covers: fit inside the box at no more than their real size, centered over a blurred copy */
+        .jogo-imagem.imagem-pequena { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+        .jogo-imagem.imagem-pequena::before { content: ""; position: absolute; inset: -30px; background: var(--img-bg) center / cover no-repeat; filter: blur(20px) brightness(.55); }
+        .jogo-imagem.imagem-pequena img { position: relative; z-index: 1; width: auto !important; height: auto !important; max-width: 100%; max-height: 100%; object-fit: contain; margin: auto; }
+    </style>
 </head>
 <body>
     <!-- Navigation Bar -->
@@ -13,7 +36,8 @@
             <div class="nav-logo">VF</div>
             <ul class="nav-menu">
                 <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#professional" class="nav-link">Professional</a></li>
+                <li><a href="#goiaba" class="nav-link">Goiaba Games</a></li>
+                <li><a href="#professional" class="nav-link">Other Studios</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
@@ -29,39 +53,191 @@
         <header id="home">
             <h1>Victor Ferrari</h1>
             <p>Game Designer</p>
+            <p class="header-resumo">Game designer and director at Goiaba Games Studio. I design systems, levels, combat and UI for PC, mobile, VR and tabletop, and I prototype my own ideas in code.</p>
         </header>
-        
-        <!-- Professional Games Section -->
-        <section id="professional">
-            <h2 class="jogos-titulo">Professional Games</h2>
-        
+
+        <!-- Goiaba Games Studio Section -->
+        <section id="goiaba">
+            <h2 class="jogos-titulo">Goiaba Games Studio</h2>
+            <p class="secao-intro">At my studio, <a href="https://goiabagamesstudio.com.br" target="_blank">Goiaba Games Studio</a>, I direct our original games and lead projects for clients, with releases on Steam, Google Play, Meta Quest and in schools.</p>
+
+            <h3 class="subsecao-titulo">Original Games</h3>
         <div class="jogos-container">
-            <!-- Professional Game 1 -->
             <div class="jogo-card">
-                <a href="https://goiabagamesstudio.itch.io/sweet-swipe" target="_blank">
+                <a href="https://store.steampowered.com/app/3323980/Sweet_Swipe" target="_blank">
                     <div class="jogo-imagem">
                         <img src="SweetSwipe.png" alt="Sweet Swipe">
                     </div>
                 </a>
                 <div class="jogo-detalhes">
-                    <h3 class="jogo-titulo"><a href="https://goiabagamesstudio.itch.io/sweet-swipe" target="_blank" class="game-title-link">Sweet Swipe</a></h3>
+                    <span class="jogo-tag">Released · Mobile · PC · Steam</span>
+                    <h3 class="jogo-titulo"><a href="https://store.steampowered.com/app/3323980/Sweet_Swipe" target="_blank" class="game-title-link">Sweet Swipe</a></h3>
                     <div class="jogo-descricao">
-                        <p>When Daniel is wrongfully arrested, young Tadeu must use his parkour skills to race against time, explore the city, and prove his brother's innocence. Dive into an emotional story about dreams, family, and resilience as you follow the path that could change their lives forever.</p>
+                        <p>A 2D parkour platformer with rhythm elements, hand-drawn urban art and an original soundtrack. When his brother Daniel is wrongfully arrested, young Tadeu races across the city to prove his innocence.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
                         <ul>
-                            <li>Worked as Game Director</li>
-                            <li>Directed artist and musicians to develop the game</li>
-                            <li>Designed and implemented parkour and rhythm system</li>
-                            <li>Designed and implemented all the user's interface</li>
+                            <li>Game Director: led the creative vision and directed the artists and musicians</li>
+                            <li>Designed and implemented the parkour movement and rhythm systems</li>
+                            <li>Level design: built the city levels around the parkour moveset</li>
+                            <li>Designed and implemented the full user interface</li>
                         </ul>
                     </div>
-                    <a href="https://goiabagamesstudio.itch.io/sweet-swipe" target="_blank" class="play-button">Play Game</a>
+                    <a href="https://store.steampowered.com/app/3323980/Sweet_Swipe" target="_blank" class="play-button">View on Steam</a>
+                    <a href="https://play.google.com/store/apps/details?id=goiabagames.sweetswipe" target="_blank" class="play-button">Get on Google Play</a>
                 </div>
             </div>
+            <div class="jogo-card">
+                <a href="https://store.steampowered.com/app/5641050/The_Adventure_Book/" target="_blank">
+                    <div class="jogo-imagem">
+                        <img src="AdventureBook.png" alt="The Adventure Book">
+                    </div>
+                </a>
+                <div class="jogo-detalhes">
+                    <span class="jogo-tag">In Development · PC · Steam</span>
+                    <h3 class="jogo-titulo"><a href="https://store.steampowered.com/app/5641050/The_Adventure_Book/" target="_blank" class="game-title-link">The Adventure Book</a></h3>
+                    <div class="jogo-descricao">
+                        <p>A dice-driven RPG where you play as a series of adventurers trying to escape a dungeon and uncover what haunts it. It grew from my Game Jam Plus 22/23 prototype into a full game coming to Steam.</p>
+                    </div>
+                    <div class="contribuicoes">
+                        <h4>Main Contributions:</h4>
+                        <ul>
+                            <li>Game Director and Producer, leading the art and programming teams</li>
+                            <li>Designed the full game, from core systems to narrative</li>
+                            <li>Level design: created the dungeon maps</li>
+                            <li>Built a custom dungeon map editor tool specifically for the game</li>
+                            <li>Designed the dice-based combat system at the core of the game</li>
+                            <li>Designed a diegetic UI where the adventure book itself is the interface</li>
+                        </ul>
+                    </div>
+                    <a href="https://store.steampowered.com/app/5641050/The_Adventure_Book/" target="_blank" class="play-button">View on Steam</a>
+                </div>
+            </div>
+            <div class="jogo-card">
+                <a href="https://loja.adoletajogos.com.br/napier" target="_blank">
+                    <div class="jogo-imagem">
+                        <img src="Napier.png" alt="Napier">
+                    </div>
+                </a>
+                <div class="jogo-detalhes">
+                    <span class="jogo-tag">Released · Physical Game</span>
+                    <h3 class="jogo-titulo"><a href="https://loja.adoletajogos.com.br/napier" target="_blank" class="game-title-link">Napier</a></h3>
+                    <div class="jogo-descricao">
+                        <p>An educational tabletop game that makes multiplication practice challenging and fun, now used as teaching material in schools.</p>
+                    </div>
+                    <div class="contribuicoes">
+                        <h4>Main Contributions:</h4>
+                        <ul>
+                            <li>Designed the rules and balanced the game</li>
+                            <li>Validated the design through playtests with students in schools throughout production</li>
+                        </ul>
+                    </div>
+                    <a href="https://loja.adoletajogos.com.br/napier" target="_blank" class="play-button">View on Store</a>
+                </div>
+            </div>
+        </div>
 
-            <!-- Professional Game 2 -->
+            <h3 class="subsecao-titulo">Client Work</h3>
+            <p class="secao-intro">Outsourced work developed by our studio for other companies.</p>
+        <div class="jogos-container">
+            <div class="jogo-card">
+                <a href="https://majimelabs.itch.io/fishandships" target="_blank">
+                    <div class="jogo-imagem">
+                        <img src="FishAndShips.jpg" alt="Fish &amp; Ships">
+                    </div>
+                </a>
+                <div class="jogo-detalhes">
+                    <span class="jogo-tag">Released · Browser</span>
+                    <h3 class="jogo-titulo"><a href="https://majimelabs.itch.io/fishandships" target="_blank" class="game-title-link">Fish &amp; Ships</a></h3>
+                    <div class="jogo-descricao">
+                        <p>A visual novel with strategic choices and multiple endings, based on real stories from traditional fishing communities. Your decisions shape Teresa's bond with her father and her future. Client: Majime Labs.</p>
+                    </div>
+                    <div class="contribuicoes">
+                        <h4>Main Contributions:</h4>
+                        <ul>
+                            <li>Programmed the dialogue and save systems</li>
+                            <li>Managed production and oversaw delivery of the UI</li>
+                        </ul>
+                    </div>
+                    <a href="https://majimelabs.itch.io/fishandships" target="_blank" class="play-button">Play Game</a>
+                </div>
+            </div>
+            <div class="jogo-card">
+                <a href="https://ludomancerstudio.itch.io/sombras-de-niteroi" target="_blank">
+                    <div class="jogo-imagem">
+                        <img src="SombrasDeNiteroi.png" alt="Sombras de Niterói">
+                    </div>
+                </a>
+                <div class="jogo-detalhes">
+                    <span class="jogo-tag">In Development · PC · Steam</span>
+                    <h3 class="jogo-titulo"><a href="https://ludomancerstudio.itch.io/sombras-de-niteroi" target="_blank" class="game-title-link">Sombras de Niterói</a></h3>
+                    <div class="jogo-descricao">
+                        <p>A dark-fantasy visual novel set in a Brazilian World of the Dead, where the ferryman takes memories as payment and every memory you give up is gone for good. Prologue to the Saga Umbral universe. Client: Ludomancer Studio.</p>
+                    </div>
+                    <div class="contribuicoes">
+                        <h4>Main Contributions:</h4>
+                        <ul>
+                            <li>Producer: managed the delivery of narrative, art and UI art</li>
+                        </ul>
+                    </div>
+                    <a href="https://ludomancerstudio.itch.io/sombras-de-niteroi" target="_blank" class="play-button">Play Demo</a>
+                </div>
+            </div>
+            <div class="jogo-card">
+                <a href="https://uzcaroco.itch.io/molecular-store" target="_blank">
+                    <div class="jogo-imagem">
+                        <img src="MolecularStore.png" alt="Molecular Store">
+                    </div>
+                </a>
+                <div class="jogo-detalhes">
+                    <span class="jogo-tag">Released · VR · Meta Quest 2 / 3</span>
+                    <h3 class="jogo-titulo"><a href="https://uzcaroco.itch.io/molecular-store" target="_blank" class="game-title-link">Molecular Store</a></h3>
+                    <div class="jogo-descricao">
+                        <p>An educational VR game where you run a small shop and build molecules with your own hands to fill customer orders. Designed to teach chemistry in public schools and museums.</p>
+                    </div>
+                    <div class="contribuicoes">
+                        <h4>Main Contributions:</h4>
+                        <ul>
+                            <li>Producer and Game Designer; created the original concept</li>
+                            <li>Designed the game's progression</li>
+                            <li>Designed a hands-on, immersive way to explore the periodic table and assemble molecules in VR</li>
+                        </ul>
+                    </div>
+                    <a href="https://uzcaroco.itch.io/molecular-store" target="_blank" class="play-button">View on Itch.io</a>
+                </div>
+            </div>
+            <div class="jogo-card">
+                <a href="https://play.google.com/store/apps/details?id=com.guardioesdaserra.goiabagames" target="_blank">
+                    <div class="jogo-imagem">
+                        <img src="GuardioesDaSerra.png" alt="Guardiões da Serra">
+                    </div>
+                </a>
+                <div class="jogo-detalhes">
+                    <span class="jogo-tag">Released · Mobile · Google Play</span>
+                    <h3 class="jogo-titulo"><a href="https://play.google.com/store/apps/details?id=com.guardioesdaserra.goiabagames" target="_blank" class="game-title-link">Guardiões da Serra</a></h3>
+                    <div class="jogo-descricao">
+                        <p>An educational mobile game for the Serra da Tiririca park that teaches visiting children about local fauna, flora and the work of the park's staff. Client: Eco Arte.</p>
+                    </div>
+                    <div class="contribuicoes">
+                        <h4>Main Contributions:</h4>
+                        <ul>
+                            <li>Producer: led the team to deliver the complete game in just two weeks</li>
+                        </ul>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.guardioesdaserra.goiabagames" target="_blank" class="play-button">Get on Google Play</a>
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <!-- Professional Games Section -->
+        <section id="professional">
+            <h2 class="jogos-titulo">Other Studios</h2>
+            <p class="secao-intro">Games I worked on at other studios, from commercial Steam releases to a project under NDA.</p>
+
+        <div class="jogos-container">
+            <!-- Professional Game 1 -->
             <div class="jogo-card">
                 <a href="https://store.steampowered.com/app/1579710/Nara_Contos_de_Resistncia/" target="_blank">
                     <div class="jogo-imagem">
@@ -69,24 +245,25 @@
                     </div>
                 </a>
                 <div class="jogo-detalhes">
+                    <span class="jogo-tag">Early Access · PC · Steam</span>
                     <h3 class="jogo-titulo"><a href="https://store.steampowered.com/app/1579710/Nara_Contos_de_Resistncia/" target="_blank" class="game-title-link">Naara</a></h3>
                     <div class="jogo-descricao">
-                        <p>Naara tells the story of a Brazilian Tupinambá indigenous woman who, in the year 1500, discovers the truth about her ancestry, and using space-time and elemental arrows as allies, must sneak through shadows to fight oppression in its most different forms and faces.</p>
+                        <p>A stealth-action game about a Tupinambá woman in the year 1500 who discovers the truth about her ancestry and uses space-time and elemental arrows to fight oppression from the shadows.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
                         <ul>
-                            <li>Implemented several mechanics such as Parkour and Swim</li>
-                            <li>Design and implementation of physics-based puzzles</li>
-                            <li>Implemented the dialogue framework to writers work with</li>
-                            <li>Implemented the cinematic framework so designer could implement their stories</li>
+                            <li>Implemented traversal mechanics, including parkour and swimming</li>
+                            <li>Designed and implemented physics-based puzzles</li>
+                            <li>Built the dialogue framework used by the writing team</li>
+                            <li>Built the cinematic framework that let designers stage story scenes</li>
                         </ul>
                     </div>
                     <a href="https://store.steampowered.com/app/1579710/Nara_Contos_de_Resistncia/" target="_blank" class="play-button">View on Steam</a>
                 </div>
             </div>
-            
-            <!-- Professional Game 3 -->
+
+            <!-- Professional Game 2 -->
             <div class="jogo-card">
                 <a href="https://store.steampowered.com/app/1051900/Exit_Limbo_Opening/" target="_blank">
                     <div class="jogo-imagem">
@@ -94,50 +271,53 @@
                     </div>
                 </a>
                 <div class="jogo-detalhes">
+                    <span class="jogo-tag">Released · PC · Steam</span>
                     <h3 class="jogo-titulo"><a href="https://store.steampowered.com/app/1051900/Exit_Limbo_Opening/" target="_blank" class="game-title-link">Exit Limbo</a></h3>
                     <div class="jogo-descricao">
-                        <p>Exit Limbo : Opening is the first chapter of a neo-retro side-scrolling beat 'em up with adventure elements, elaborated fighting mechanics, memorable enemies and a truly unique setting and visual art style.</p>
+                        <p>The first chapter of a neo-retro side-scrolling beat 'em up with adventure elements, deep fighting mechanics and a striking visual style.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
                         <ul>
-                            <li>Implemented the camera system including the controller and its transformations</li>
-                            <li>Fighting system development</li>
-                            <li>Visual effects programming</li>
+                            <li>Built the camera system, including the controller and its transitions</li>
+                            <li>Developed the fighting system</li>
+                            <li>Programmed the visual effects</li>
                         </ul>
                     </div>
                     <a href="https://store.steampowered.com/app/1051900/Exit_Limbo_Opening/" target="_blank" class="play-button">View on Steam</a>
                 </div>
             </div>
 
-            <!-- Professional Game 4 - In Development -->
+            <!-- Professional Game 3 - In Development -->
             <div class="jogo-card">
                 <div class="jogo-imagem">
                     <img src="Untitled.png" alt="Untitled RPG Project">
                 </div>
                 <div class="jogo-detalhes">
-                    <h3 class="jogo-titulo">Untitled Project (In Development)</h3>
+                    <span class="jogo-tag">In Development · PC · Steam</span>
+                    <h3 class="jogo-titulo">Untitled Project (NDA)</h3>
                     <div class="jogo-descricao">
-                        <p>A tactical turn-based top-down RPG where strategy and character customization are key. Command your team in strategic battles, utilizing unique abilities and positioning to overcome challenging encounters.</p>
+                        <p>A tactical, turn-based top-down RPG built around positioning, unique abilities and character customization.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
                         <ul>
-                            <li>Implemented turn-based combat system with tactical positioning</li>
-                            <li>Designed and developed multiple attack types and character-specific movement abilities</li>
-                            <li>Created customizable skill system allowing unique playstyles for each character</li>
-                            <li>Programmed enemy AI behavior and decision-making system</li>
+                            <li>Implemented the turn-based combat system with tactical positioning</li>
+                            <li>Designed and developed attack types and character-specific movement abilities</li>
+                            <li>Created a customizable skill system that gives each character its own playstyle</li>
+                            <li>Programmed enemy AI behavior and decision-making</li>
                         </ul>
                     </div>
                 </div>
             </div>
         </div>
         </section>
-        
+
         <!-- Game Jams and Side Projects Section -->
         <section id="projects">
             <h2 class="jogos-titulo">Game Jams and Side Projects</h2>
-        
+            <p class="secao-intro">Game jams, experiments and teaching projects where I test mechanics, tools and design ideas quickly.</p>
+
         <div class="jogos-container">
             <!-- Side Project 1 -->
             <div class="jogo-card">
@@ -147,22 +327,23 @@
                     </div>
                 </a>
                 <div class="jogo-detalhes">
+                    <span class="jogo-tag">Game Jam · Browser · Mobile</span>
                     <h3 class="jogo-titulo"><a href="https://victorsassi.itch.io/the-adventure-book" target="_blank" class="game-title-link">The Adventure Book</a></h3>
                     <div class="jogo-descricao">
-                        <p>Developed for the Game Jam Plus 22/23. Relive the excitement of having your life set by the dice roll. Play this fast pace multiplatform game where you, the adventurer, try to crawl out of the dungeon.</p>
+                        <p>Made for Game Jam Plus 22/23 and later developed into a full game at Goiaba. A fast-paced dungeon crawl where the dice decide your fate.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
                         <ul>
-                            <li>Design and implement the procedural creation of the environment, fight encounters and story text.</li>
-                            <li>Designed the main game loop and progression</li>
+                            <li>Designed and implemented procedural generation for environments, encounters and story text</li>
+                            <li>Designed the core game loop and progression</li>
                             <li>Animated the characters</li>
                         </ul>
                     </div>
                     <a href="https://victorsassi.itch.io/the-adventure-book" target="_blank" class="play-button">Play Game</a>
                 </div>
             </div>
-            
+
             <!-- Side Project 2 -->
             <div class="jogo-card">
                 <a href="https://rollinorama.itch.io/joene-no-castelo-ilusionista" target="_blank">
@@ -171,15 +352,17 @@
                     </div>
                 </a>
                 <div class="jogo-detalhes">
+                    <span class="jogo-tag">Game Jam · Browser</span>
                     <h3 class="jogo-titulo"><a href="https://rollinorama.itch.io/joene-no-castelo-ilusionista" target="_blank" class="game-title-link">Joene e o Castelo Ilusionista</a></h3>
                     <div class="jogo-descricao">
-                        <p>Developed for the PodQuestJam 2021. Embark on this challenge and help Joene discover what happened to her family's castle! In the Illusionist Castle, nothing is what it seems to be. Taken by a strange curse, the castle that used to be cozy and welcoming is now dark and menacing. Explore its rooms, unravel its mysteries, and use the Light of Truth to free the castle from the Curse!</p>
+                        <p>Made for PodQuestJam 2021. A pixel-art puzzle platformer where Joene explores her cursed family castle, where nothing is what it seems, and uses the Light of Truth to break the curse.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
                         <ul>
-                            <li>Worked as level designer and programmer</li>
-                            <li>Created the tutorial levels which teach the player the game mechanics</li>
+                            <li>Level design: designed the castle's levels and puzzles</li>
+                            <li>Programmed gameplay</li>
+                            <li>Designed the tutorial levels that introduce the game's mechanics to the player</li>
                         </ul>
                     </div>
                     <a href="https://rollinorama.itch.io/joene-no-castelo-ilusionista" target="_blank" class="play-button">Play Game</a>
@@ -194,9 +377,10 @@
                     </div>
                 </a>
                 <div class="jogo-detalhes">
+                    <span class="jogo-tag">Game Jam · Browser</span>
                     <h3 class="jogo-titulo"><a href="https://victorsassi.itch.io/of-a-feather" target="_blank" class="game-title-link">Of a Feather</a></h3>
                     <div class="jogo-descricao">
-                        <p>Developed for the Cultural-Cross Impact Gamejam 2022. You play as a crow who has lost its feathers and cannot fly. In order to regain your ability to fly, you must talk to people and listen to their stories. You will be given a feather in learning about their experiences and doing small quests for them. When you gather enough feathers, you can fly away and win the game.</p>
+                        <p>Made for the Cultural-Cross Impact Gamejam 2022. A narrative game where a crow that lost its feathers earns them back by listening to people's stories and helping with small quests.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
@@ -217,15 +401,16 @@
                     </div>
                 </a>
                 <div class="jogo-detalhes">
+                    <span class="jogo-tag">Prototype · Browser</span>
                     <h3 class="jogo-titulo"><a href="https://victorsassi.itch.io/wheres-my-grandma" target="_blank" class="game-title-link">Where's My Grandma</a></h3>
                     <div class="jogo-descricao">
-                        <p>Final project of my technical programming degree in 2020. Your lost and confused grandmother entered an abandoned factory called SUZU. You need to find her while trying not to be killed.</p>
+                        <p>Final project of my technical programming degree (2020). A top-down horror puzzle game: find your lost grandmother inside the abandoned SUZU factory without getting killed.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
                         <ul>
-                            <li>Created a real time puzzle system for this horror game</li>
-                            <li>Created and implemented a level generator based on pixelated images and wrote about it in this <a href="https://victorsassi.itch.io/wheres-my-grandma/devlog/153114/level-generator" class="footer-link" target="_blank">article</a></li>
+                            <li>Designed a real-time puzzle system for horror gameplay</li>
+                            <li>Built a level generator that creates levels from pixel images, and wrote about it in this <a href="https://victorsassi.itch.io/wheres-my-grandma/devlog/153114/level-generator" class="footer-link" target="_blank">article</a></li>
                         </ul>
                     </div>
                     <a href="https://victorsassi.itch.io/wheres-my-grandma" target="_blank" class="play-button">Play Game</a>
@@ -240,16 +425,17 @@
                     </div>
                 </a>
                 <div class="jogo-detalhes">
+                    <span class="jogo-tag">Prototype · Browser</span>
                     <h3 class="jogo-titulo"><a href="https://victorsassi.itch.io/bow-man" target="_blank" class="game-title-link">Bow Man Remake</a></h3>
                     <div class="jogo-descricao">
-                        <p>Rethinking the classic game Bow Man as an exercise to fix the design problems in the original game.</p>
+                        <p>A redesign of the classic Bow Man, made as an exercise in identifying and fixing the original game's design problems.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
                         <ul>
-                            <li>Implemented a line view for shooting an arrow</li>
-                            <li>Saved the previous shoot informations</li>
-                            <li>Populated the world to help visualize the arrow's movement</li>
+                            <li>Added an aiming line so players can read a shot before firing</li>
+                            <li>Kept a record of the previous shot so players can adjust their aim</li>
+                            <li>Populated the world with reference objects that make the arrow's movement easier to read</li>
                         </ul>
                     </div>
                     <a href="https://victorsassi.itch.io/bow-man" target="_blank" class="play-button">Play Game</a>
@@ -264,27 +450,53 @@
                     </div>
                 </a>
                 <div class="jogo-detalhes">
+                    <span class="jogo-tag">Prototype · Browser</span>
                     <h3 class="jogo-titulo"><a href="https://victorsassi.itch.io/live-as-a-penguin" target="_blank" class="game-title-link">Live as a Penguin</a></h3>
                     <div class="jogo-descricao">
-                        <p>I developed this game to learn PuzzleScript. Live as a penguin! Experience life with all the perks of being a penguin — waddle, slide, and hunt for fish while trying to survive the challenges ahead!!</p>
+                        <p>A puzzle game I made to learn PuzzleScript: waddle, slide and hunt for fish as a penguin.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
                         <ul>
-                            <li>Created a puzzle system with progressive difficulty</li>
-                            <li>Implemented only with puzzlescript</li>
+                            <li>Designed a set of puzzles with progressive difficulty</li>
+                            <li>Built entirely in PuzzleScript</li>
                         </ul>
                     </div>
                     <a href="https://victorsassi.itch.io/live-as-a-penguin" target="_blank" class="play-button">Play Game</a>
                 </div>
             </div>
 
+            <!-- Side Project 7 -->
+            <div class="jogo-card">
+                <a href="https://gaylussacschool.itch.io/geometry-asteroids" target="_blank">
+                    <div class="jogo-imagem">
+                        <img src="GeometryAsteroids.png" alt="Geometry Asteroids">
+                    </div>
+                </a>
+                <div class="jogo-detalhes">
+                    <span class="jogo-tag">Prototype · Browser</span>
+                    <h3 class="jogo-titulo"><a href="https://gaylussacschool.itch.io/geometry-asteroids" target="_blank" class="game-title-link">Geometry Asteroids</a></h3>
+                    <div class="jogo-descricao">
+                        <p>A classroom project from a game programming course I designed and taught at Instituto Gaylussac. An Asteroids-style arcade shooter: move with WASD, aim with the mouse and survive as long as you can.</p>
+                    </div>
+                    <div class="contribuicoes">
+                        <h4>Main Contributions:</h4>
+                        <ul>
+                            <li>Designed and taught the game programming course</li>
+                            <li>Built the game in Construct as the course's hands-on example</li>
+                        </ul>
+                    </div>
+                    <a href="https://gaylussacschool.itch.io/geometry-asteroids" target="_blank" class="play-button">Play Game</a>
+                </div>
+            </div>
+
         </div>
         </section>
-        
+
         <!-- Contact Section -->
         <section id="contact" class="contact-section">
             <h2 class="contact-titulo">Get in Touch</h2>
+            <p class="secao-intro">Looking for a game designer who can also prototype and ship? I'm open to new roles, projects and collaborations.</p>
             <div class="contact-container">
                 <div class="contact-info">
                     <div class="contact-item">
@@ -315,17 +527,25 @@
                             <a href="https://victorsassi.itch.io" class="contact-link" target="_blank">victorsassi.itch.io</a>
                         </div>
                     </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🍈</span>
+                        <div class="contact-details">
+                            <strong>Studio</strong>
+                            <a href="https://goiabagamesstudio.com.br" class="contact-link" target="_blank">goiabagamesstudio.com.br</a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
-        
+
         <footer>
             <div class="links-adicionais">
-                <p>Learn more about my work: <a href="Curriculo_Victor_en.pdf" class="footer-link" target="_blank">My Curriculum</a> | 
-                                             <a href="https://victorsassi.itch.io" class="footer-link" target="_blank">All My Games</a> | 
-                                             <a href="https://www.instagram.com/artwithpython/" class="footer-link" target="_blank">Art & Code</a></p>
+                <p>Learn more about my work: <a href="Curriculo_Victor_en.pdf" class="footer-link" target="_blank">My Curriculum</a> |
+                                             <a href="https://victorsassi.itch.io" class="footer-link" target="_blank">All My Games</a> |
+                                             <a href="https://goiabagamesstudio.com.br" class="footer-link" target="_blank">Goiaba Games Studio</a> |
+                                             <a href="https://www.instagram.com/artwithpython/" class="footer-link" target="_blank">Art &amp; Code</a></p>
             </div>
-            <p><span class="book-icon">📚</span> Developed with passion and lots of coffee <span class="coffee-icon">☕</span> — © 2025</p>
+            <p><span class="book-icon">📚</span> Developed with passion and lots of coffee <span class="coffee-icon">☕</span> — © 2026</p>
         </footer>
     </div>
 
@@ -352,32 +572,21 @@
         window.addEventListener('scroll', () => {
             let current = '';
             const sections = document.querySelectorAll('section, header');
-            const navbarHeight = 60; // Height of our fixed navbar
-            const scrollOffset = 100; // Additional offset for better UX
-            const totalOffset = navbarHeight + scrollOffset;
-            
+            const totalOffset = 60 + 100; // navbar height + extra offset
+
             sections.forEach(section => {
                 const sectionTop = section.offsetTop;
                 const sectionHeight = section.clientHeight;
-                const sectionId = section.getAttribute('id');
-                
-                // Check if section is in viewport considering our offset
-                if (scrollY >= (sectionTop - totalOffset) && 
+                if (scrollY >= (sectionTop - totalOffset) &&
                     scrollY < (sectionTop + sectionHeight - totalOffset)) {
-                    current = sectionId;
+                    current = section.getAttribute('id');
                 }
             });
 
-            // Update active states
             navLinks.forEach(link => {
-                link.classList.remove('active');
-                const linkTarget = link.getAttribute('href').substring(1);
-                if (linkTarget === current) {
-                    link.classList.add('active');
-                }
+                link.classList.toggle('active', link.getAttribute('href').substring(1) === current);
             });
 
-            // Handle edge case: if we're at the very top, highlight Home
             if (window.scrollY < totalOffset) {
                 navLinks.forEach(link => link.classList.remove('active'));
                 const homeLink = document.querySelector('a[href="#home"]');
@@ -389,29 +598,36 @@
         navLinks.forEach(link => {
             link.addEventListener('click', (e) => {
                 e.preventDefault();
-                const targetId = link.getAttribute('href').substring(1);
-                const targetSection = document.getElementById(targetId);
-                
+                const targetSection = document.getElementById(link.getAttribute('href').substring(1));
                 if (targetSection) {
-                    const navbarHeight = 60;
-                    const scrollOffset = 20; // Small offset for visual breathing room
-                    const totalOffset = navbarHeight + scrollOffset;
-                    
-                    const targetPosition = targetSection.offsetTop - totalOffset;
-                    
                     window.scrollTo({
-                        top: Math.max(0, targetPosition), // Ensure we don't scroll above page top
+                        top: Math.max(0, targetSection.offsetTop - (60 + 20)),
                         behavior: 'smooth'
                     });
                 }
             });
         });
 
+        // Every cover fits inside its box (never stretched or cropped), over a blurred copy of itself
+        function fixSmallImages() {
+            document.querySelectorAll('.jogo-imagem img').forEach(img => {
+                const box = img.closest('.jogo-imagem');
+                const apply = () => {
+                    if (box.classList.contains('imagem-pequena')) return;
+                    const w = box.clientWidth, hgt = box.clientHeight;
+                    if (img.naturalWidth) {
+                        box.style.aspectRatio = w + ' / ' + hgt;   // keep the box the same size
+                        box.style.setProperty('--img-bg', 'url("' + img.currentSrc + '")');
+                        box.classList.add('imagem-pequena');
+                    }
+                };
+                if (img.complete) apply(); else img.addEventListener('load', apply);
+            });
+        }
+        window.addEventListener('load', fixSmallImages);
+
         // Set initial active state on page load
-        window.addEventListener('load', () => {
-            // Trigger scroll event to set initial active state
-            window.dispatchEvent(new Event('scroll'));
-        });
+        window.addEventListener('load', () => window.dispatchEvent(new Event('scroll')));
     </script>
 </body>
 </html>
