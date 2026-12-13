@@ -21,6 +21,11 @@
         #goiaba .jogos-titulo { margin-top: 0; }
         /* Section titles match the name size */
         h2.jogos-titulo, h2.contact-titulo { font-size: clamp(1.8rem, 4vw, 2.4rem); }
+        /* Highlighted keywords (genre, tools): bold, and lighter than the surrounding text */
+        .destaque { font-weight: 700; color: #fff; color: color-mix(in srgb, currentColor 30%, #fff); }
+        .jogo-ferramentas { margin: 10px 0 14px; font-size: .95rem; }
+        /* "Tools:" label uses the same yellow as the "Main Contributions" heading */
+        .jogo-ferramentas strong { color: var(--cor-titulo, #f5c518); }
         .jogo-tag { display: inline-block; font-size: .75rem; padding: 2px 8px; border-radius: 999px; border: 1px solid currentColor; opacity: .75; margin-bottom: 8px; }
 
         /* Covers: fit inside the box at no more than their real size, centered over a blurred copy */
@@ -73,7 +78,7 @@
                     <span class="jogo-tag">Released · Mobile · PC · Steam</span>
                     <h3 class="jogo-titulo"><a href="https://store.steampowered.com/app/3323980/Sweet_Swipe" target="_blank" class="game-title-link">Sweet Swipe</a></h3>
                     <div class="jogo-descricao">
-                        <p>A casual 2D parkour platformer with rhythm elements, hand-drawn urban art and an original soundtrack. When his brother Daniel is wrongfully arrested, young Tadeu races across the city to prove his innocence.</p>
+                        <p>A casual <span class="destaque">2D parkour platformer</span> with <span class="destaque">rhythm elements</span>, hand-drawn urban art and an original soundtrack. When his brother Daniel is wrongfully arrested, young Tadeu races across the city to prove his innocence.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
@@ -84,6 +89,7 @@
                             <li>Designed and implemented the full user interface</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Unity</span> · <span class="destaque">Notion</span></p>
                     <a href="https://store.steampowered.com/app/3323980/Sweet_Swipe" target="_blank" class="play-button">View on Steam</a>
                     <a href="https://play.google.com/store/apps/details?id=goiabagames.sweetswipe" target="_blank" class="play-button">Get on Google Play</a>
                 </div>
@@ -98,7 +104,7 @@
                     <span class="jogo-tag">In Development · PC · Steam</span>
                     <h3 class="jogo-titulo"><a href="https://store.steampowered.com/app/5641050/The_Adventure_Book/" target="_blank" class="game-title-link">The Adventure Book</a></h3>
                     <div class="jogo-descricao">
-                        <p>A dice-driven RPG where you play as a series of adventurers trying to escape a dungeon and uncover what haunts it. It grew from my Game Jam Plus 22/23 prototype into a full game coming to Steam.</p>
+                        <p>A <span class="destaque">roguelike</span> with <span class="destaque">dice-driven RPG mechanics</span> where you play as a series of adventurers trying to escape a dungeon and uncover what haunts it. It grew from my Game Jam Plus 22/23 prototype into a full game coming to Steam.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
@@ -106,11 +112,12 @@
                             <li>Game Director and Producer, leading the art and programming teams</li>
                             <li>Designed the full game, from core systems to narrative</li>
                             <li>Level design: created the dungeon maps</li>
-                            <li>Built a custom dungeon map editor tool specifically for the game</li>
+                            <li>Built a <span class="destaque">custom dungeon map editor tool</span> specifically for the game</li>
                             <li>Designed the dice-based combat system at the core of the game</li>
                             <li>Designed a diegetic UI where the adventure book itself is the interface</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Unity</span> · <span class="destaque">Notion</span></p>
                     <a href="https://store.steampowered.com/app/5641050/The_Adventure_Book/" target="_blank" class="play-button">View on Steam</a>
                 </div>
             </div>
@@ -124,7 +131,7 @@
                     <span class="jogo-tag">Released · Physical Game</span>
                     <h3 class="jogo-titulo"><a href="https://loja.adoletajogos.com.br/napier" target="_blank" class="game-title-link">Napier</a></h3>
                     <div class="jogo-descricao">
-                        <p>An educational tabletop game that makes multiplication practice challenging and fun, now used as teaching material in schools.</p>
+                        <p>An <span class="destaque">educational tabletop game</span> that makes multiplication practice challenging and fun, now used as teaching material in schools.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
@@ -133,6 +140,7 @@
                             <li>Validated the design through playtests with students in schools throughout production</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Pen and Paper</span> · <span class="destaque">Notion</span></p>
                     <a href="https://loja.adoletajogos.com.br/napier" target="_blank" class="play-button">View on Store</a>
                 </div>
             </div>
@@ -151,7 +159,7 @@
                     <span class="jogo-tag">Released · Browser</span>
                     <h3 class="jogo-titulo"><a href="https://majimelabs.itch.io/fishandships" target="_blank" class="game-title-link">Fish &amp; Ships</a></h3>
                     <div class="jogo-descricao">
-                        <p>A visual novel with strategic choices and multiple endings, based on real stories from traditional fishing communities. Your decisions shape Teresa's bond with her father and her future. Client: Majime Labs.</p>
+                        <p>A <span class="destaque">visual novel</span> with strategic choices and multiple endings, based on real stories from traditional fishing communities. Your decisions shape Teresa's bond with her father and her future. Client: Majime Labs.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
@@ -160,6 +168,7 @@
                             <li>Managed production and oversaw delivery of the UI</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Unity</span> · <span class="destaque">Notion</span></p>
                     <a href="https://majimelabs.itch.io/fishandships" target="_blank" class="play-button">Play Game</a>
                 </div>
             </div>
@@ -173,7 +182,7 @@
                     <span class="jogo-tag">In Development · PC · Steam</span>
                     <h3 class="jogo-titulo"><a href="https://ludomancerstudio.itch.io/sombras-de-niteroi" target="_blank" class="game-title-link">Sombras de Niterói</a></h3>
                     <div class="jogo-descricao">
-                        <p>A dark-fantasy visual novel set in a Brazilian World of the Dead, where the ferryman takes memories as payment and every memory you give up is gone for good. Prologue to the Saga Umbral universe. Client: Ludomancer Studio.</p>
+                        <p>A <span class="destaque">dark-fantasy visual novel</span> set in a Brazilian World of the Dead, where the ferryman takes memories as payment and every memory you give up is gone for good. Prologue to the Saga Umbral universe. Client: Ludomancer Studio.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
@@ -181,6 +190,7 @@
                             <li>Producer: managed the delivery of narrative, art and UI art</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Unity</span> · <span class="destaque">Notion</span></p>
                     <a href="https://ludomancerstudio.itch.io/sombras-de-niteroi" target="_blank" class="play-button">Play Demo</a>
                 </div>
             </div>
@@ -194,7 +204,7 @@
                     <span class="jogo-tag">Released · VR · Meta Quest 2 / 3</span>
                     <h3 class="jogo-titulo"><a href="https://uzcaroco.itch.io/molecular-store" target="_blank" class="game-title-link">Molecular Store</a></h3>
                     <div class="jogo-descricao">
-                        <p>An educational VR game where you run a small shop and build molecules with your own hands to fill customer orders. Designed to teach chemistry in public schools and museums.</p>
+                        <p>An <span class="destaque">educational VR game</span> where you run a small shop and build molecules with your own hands to fill customer orders. Designed to teach chemistry in public schools and museums.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
@@ -204,6 +214,7 @@
                             <li>Designed a hands-on, immersive way to explore the periodic table and assemble molecules in VR</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Unreal Engine</span> · <span class="destaque">Notion</span></p>
                     <a href="https://uzcaroco.itch.io/molecular-store" target="_blank" class="play-button">View on Itch.io</a>
                 </div>
             </div>
@@ -217,7 +228,7 @@
                     <span class="jogo-tag">Released · Mobile · Google Play</span>
                     <h3 class="jogo-titulo"><a href="https://play.google.com/store/apps/details?id=com.guardioesdaserra.goiabagames" target="_blank" class="game-title-link">Guardiões da Serra</a></h3>
                     <div class="jogo-descricao">
-                        <p>An educational mobile game for the Serra da Tiririca park that teaches visiting children about local fauna, flora and the work of the park's staff. Client: Eco Arte.</p>
+                        <p>An <span class="destaque">educational mobile game</span> for the Serra da Tiririca park that teaches visiting children about local fauna, flora and the work of the park's staff. Client: Eco Arte.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
@@ -225,6 +236,7 @@
                             <li>Producer: led the team to deliver the complete game in just two weeks</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Unity</span> · <span class="destaque">Notion</span></p>
                     <a href="https://play.google.com/store/apps/details?id=com.guardioesdaserra.goiabagames" target="_blank" class="play-button">Get on Google Play</a>
                 </div>
             </div>
@@ -248,7 +260,7 @@
                     <span class="jogo-tag">Early Access · PC · Steam</span>
                     <h3 class="jogo-titulo"><a href="https://store.steampowered.com/app/1579710/Nara_Contos_de_Resistncia/" target="_blank" class="game-title-link">Naara</a></h3>
                     <div class="jogo-descricao">
-                        <p>A stealth-action game about a Tupinambá woman in the year 1500 who discovers the truth about her ancestry and uses space-time and elemental arrows to fight oppression from the shadows.</p>
+                        <p>A <span class="destaque">stealth-action game</span> about a Tupinambá woman in the year 1500 who discovers the truth about her ancestry and uses space-time and elemental arrows to fight oppression from the shadows.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
@@ -259,6 +271,7 @@
                             <li>Built the cinematic framework that let designers stage story scenes</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Unity</span></p>
                     <a href="https://store.steampowered.com/app/1579710/Nara_Contos_de_Resistncia/" target="_blank" class="play-button">View on Steam</a>
                 </div>
             </div>
@@ -274,7 +287,7 @@
                     <span class="jogo-tag">Released · PC · Steam</span>
                     <h3 class="jogo-titulo"><a href="https://store.steampowered.com/app/1051900/Exit_Limbo_Opening/" target="_blank" class="game-title-link">Exit Limbo</a></h3>
                     <div class="jogo-descricao">
-                        <p>The first chapter of a neo-retro side-scrolling beat 'em up with adventure elements, deep fighting mechanics and a striking visual style.</p>
+                        <p>The first chapter of a neo-retro <span class="destaque">side-scrolling beat 'em up</span> with adventure elements, deep fighting mechanics and a striking visual style.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
@@ -284,6 +297,7 @@
                             <li>Programmed the visual effects</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Unity</span></p>
                     <a href="https://store.steampowered.com/app/1051900/Exit_Limbo_Opening/" target="_blank" class="play-button">View on Steam</a>
                 </div>
             </div>
@@ -297,7 +311,7 @@
                     <span class="jogo-tag">In Development · PC · Steam</span>
                     <h3 class="jogo-titulo">Untitled Project (NDA)</h3>
                     <div class="jogo-descricao">
-                        <p>A tactical, turn-based top-down RPG built around positioning, unique abilities and character customization.</p>
+                        <p>A <span class="destaque">tactical, turn-based top-down RPG</span> built around positioning, unique abilities and character customization.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
@@ -308,6 +322,7 @@
                             <li>Programmed enemy AI behavior and decision-making</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Unity</span></p>
                 </div>
             </div>
         </div>
@@ -330,16 +345,17 @@
                     <span class="jogo-tag">Game Jam · Browser · Mobile</span>
                     <h3 class="jogo-titulo"><a href="https://victorsassi.itch.io/the-adventure-book" target="_blank" class="game-title-link">The Adventure Book</a></h3>
                     <div class="jogo-descricao">
-                        <p>Made for Game Jam Plus 22/23 and later developed into a full game at Goiaba. A fast-paced dungeon crawl where the dice decide your fate.</p>
+                        <p>Made for Game Jam Plus 22/23 and later developed into a full game at Goiaba. A fast-paced <span class="destaque">dungeon crawl</span> where the dice decide your fate.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
                         <ul>
-                            <li>Designed and implemented procedural generation for environments, encounters and story text</li>
+                            <li>Designed and implemented <span class="destaque">procedural generation</span> for environments, encounters and story text</li>
                             <li>Designed the core game loop and progression</li>
                             <li>Animated the characters</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Unity</span></p>
                     <a href="https://victorsassi.itch.io/the-adventure-book" target="_blank" class="play-button">Play Game</a>
                 </div>
             </div>
@@ -355,7 +371,7 @@
                     <span class="jogo-tag">Game Jam · Browser</span>
                     <h3 class="jogo-titulo"><a href="https://rollinorama.itch.io/joene-no-castelo-ilusionista" target="_blank" class="game-title-link">Joene e o Castelo Ilusionista</a></h3>
                     <div class="jogo-descricao">
-                        <p>Made for PodQuestJam 2021. A pixel-art puzzle platformer where Joene explores her cursed family castle, where nothing is what it seems, and uses the Light of Truth to break the curse.</p>
+                        <p>Made for PodQuestJam 2021. A <span class="destaque">pixel-art puzzle platformer</span> where Joene explores her cursed family castle, where nothing is what it seems, and uses the Light of Truth to break the curse.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
@@ -365,6 +381,7 @@
                             <li>Designed the tutorial levels that introduce the game's mechanics to the player</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Unity</span></p>
                     <a href="https://rollinorama.itch.io/joene-no-castelo-ilusionista" target="_blank" class="play-button">Play Game</a>
                 </div>
             </div>
@@ -380,7 +397,7 @@
                     <span class="jogo-tag">Game Jam · Browser</span>
                     <h3 class="jogo-titulo"><a href="https://victorsassi.itch.io/of-a-feather" target="_blank" class="game-title-link">Of a Feather</a></h3>
                     <div class="jogo-descricao">
-                        <p>Made for the Cultural-Cross Impact Gamejam 2022. A narrative game where a crow that lost its feathers earns them back by listening to people's stories and helping with small quests.</p>
+                        <p>Made for the Cultural-Cross Impact Gamejam 2022. A <span class="destaque">narrative game</span> where a crow that lost its feathers earns them back by listening to people's stories and helping with small quests.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
@@ -389,6 +406,7 @@
                             <li>Designed and implemented the quest system</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Unity</span></p>
                     <a href="https://victorsassi.itch.io/of-a-feather" target="_blank" class="play-button">Play Game</a>
                 </div>
             </div>
@@ -404,15 +422,16 @@
                     <span class="jogo-tag">Prototype · Browser</span>
                     <h3 class="jogo-titulo"><a href="https://victorsassi.itch.io/wheres-my-grandma" target="_blank" class="game-title-link">Where's My Grandma</a></h3>
                     <div class="jogo-descricao">
-                        <p>Final project of my technical programming degree (2020). A top-down horror puzzle game: find your lost grandmother inside the abandoned SUZU factory without getting killed.</p>
+                        <p>Final project of my technical programming degree (2020). A <span class="destaque">top-down horror puzzle game</span>: find your lost grandmother inside the abandoned SUZU factory without getting killed.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
                         <ul>
                             <li>Designed a real-time puzzle system for horror gameplay</li>
-                            <li>Built a level generator that creates levels from pixel images, and wrote about it in this <a href="https://victorsassi.itch.io/wheres-my-grandma/devlog/153114/level-generator" class="footer-link" target="_blank">article</a></li>
+                            <li>Built a <span class="destaque">level generator</span> that creates levels from pixel images, and wrote about it in this <a href="https://victorsassi.itch.io/wheres-my-grandma/devlog/153114/level-generator" class="footer-link" target="_blank">article</a></li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Unity</span></p>
                     <a href="https://victorsassi.itch.io/wheres-my-grandma" target="_blank" class="play-button">Play Game</a>
                 </div>
             </div>
@@ -428,7 +447,7 @@
                     <span class="jogo-tag">Prototype · Browser</span>
                     <h3 class="jogo-titulo"><a href="https://victorsassi.itch.io/bow-man" target="_blank" class="game-title-link">Bow Man Remake</a></h3>
                     <div class="jogo-descricao">
-                        <p>A redesign of the classic Bow Man, made as an exercise in identifying and fixing the original game's design problems.</p>
+                        <p>A redesign of the classic Bow Man, a <span class="destaque">Flash-style archery game</span>, made as an exercise in identifying and fixing the original game's design problems.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
@@ -438,6 +457,7 @@
                             <li>Populated the world with reference objects that make the arrow's movement easier to read</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Unity</span></p>
                     <a href="https://victorsassi.itch.io/bow-man" target="_blank" class="play-button">Play Game</a>
                 </div>
             </div>
@@ -453,15 +473,16 @@
                     <span class="jogo-tag">Prototype · Browser</span>
                     <h3 class="jogo-titulo"><a href="https://victorsassi.itch.io/live-as-a-penguin" target="_blank" class="game-title-link">Live as a Penguin</a></h3>
                     <div class="jogo-descricao">
-                        <p>A puzzle game I made to learn PuzzleScript: waddle, slide and hunt for fish as a penguin.</p>
+                        <p>A <span class="destaque">puzzle game</span> I made to learn <span class="destaque">PuzzleScript</span>: waddle, slide and hunt for fish as a penguin.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
                         <ul>
                             <li>Designed a set of puzzles with progressive difficulty</li>
-                            <li>Built entirely in PuzzleScript</li>
+                            <li>Built entirely in <span class="destaque">PuzzleScript</span></li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">PuzzleScript</span></p>
                     <a href="https://victorsassi.itch.io/live-as-a-penguin" target="_blank" class="play-button">Play Game</a>
                 </div>
             </div>
@@ -477,15 +498,16 @@
                     <span class="jogo-tag">Prototype · Browser</span>
                     <h3 class="jogo-titulo"><a href="https://gaylussacschool.itch.io/geometry-asteroids" target="_blank" class="game-title-link">Geometry Asteroids</a></h3>
                     <div class="jogo-descricao">
-                        <p>A classroom project from a game programming course I designed and taught at Instituto Gaylussac. An Asteroids-style arcade shooter: move with WASD, aim with the mouse and survive as long as you can.</p>
+                        <p>A classroom project from a game programming course I designed and taught at Instituto Gaylussac. An <span class="destaque">Asteroids-style arcade shooter</span>: move with WASD, aim with the mouse and survive as long as you can.</p>
                     </div>
                     <div class="contribuicoes">
                         <h4>Main Contributions:</h4>
                         <ul>
                             <li>Designed and taught the game programming course</li>
-                            <li>Built the game in Construct as the course's hands-on example</li>
+                            <li>Built the game in <span class="destaque">Construct</span> as the course's hands-on example</li>
                         </ul>
                     </div>
+                    <p class="jogo-ferramentas"><strong>Tools:</strong> <span class="destaque">Construct</span></p>
                     <a href="https://gaylussacschool.itch.io/geometry-asteroids" target="_blank" class="play-button">Play Game</a>
                 </div>
             </div>
@@ -557,6 +579,10 @@
     </div>
 
     <script>
+        // Copy the exact color of the "Main Contributions" heading for the "Tools:" label
+        const contribTitle = document.querySelector('.contribuicoes h4');
+        if (contribTitle) document.documentElement.style.setProperty('--cor-titulo', getComputedStyle(contribTitle).color);
+
         // Mobile menu functionality
         const hamburger = document.querySelector('.hamburger');
         const navMenu = document.querySelector('.nav-menu');
